@@ -1,6 +1,7 @@
 {
   "rewrites": [
-    { "source": "/api/:path*", "destination": "https://mern-ecommerce-wzsk.onrender.com/api/:path*" },
+    { "source": "/api/:path*", "destination": "https://nizar-projects.onrender.com/api/:path*" },
+    { "source": "/uploads/:path*", "destination": "https://nizar-projects.onrender.com/uploads/:path*" },
     { "source": "/(.*)", "destination": "/index.html" }
   ]
 }
